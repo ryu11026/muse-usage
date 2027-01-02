@@ -1,9 +1,9 @@
 {
   "plan": "free",
-  "weekly_used_percent": 100,
-  "weekly_reset_iso": "2027-01-02T09:22:00+09:00",
-  "weekly_reset_label": "1月2日（土）09:22",
+  "weekly_used_percent": 0,
+  "weekly_reset_iso": "2027-01-09T09:58:00+09:00",
+  "weekly_reset_label": "1月9日（土）09:58",
   "additional_used_percent": 37,
-  "additional_left_label": "630M",
-  "updated_at": "2027-01-02T08:00:13+09:00"
+  "additional_left_label": "632M",
+  "updated_at": "2027-01-02T15:27:06+09:00"
 }
